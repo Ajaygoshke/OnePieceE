@@ -1,0 +1,97 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background-color: #111;
+    padding: 15px 0;
+}
+
+#nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Search */
+#search {
+    padding: 8px 12px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* Links */
+#nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#nav a:hover {
+    color: orange;
+}
+
+/* ===== MAIN ===== */
+#main {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* ===== CART ITEMS GRID ===== */
+#cart-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD STYLE ===== */
+.cart-card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.cart-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+.cart-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Name */
+.cart-card h2 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+.cart-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.cart-card button:hover {
+    background: darkred;
+}

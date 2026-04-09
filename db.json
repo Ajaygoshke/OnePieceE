@@ -1,0 +1,35 @@
+{
+  "user": [
+    {
+      "id": "812e",
+      "username": "ajay",
+      "email": "ajay@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "bfcd",
+      "username": "nikki",
+      "email": "nikki@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "08fa",
+      "username": "chandhu",
+      "email": "chanu@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "6a9b",
+      "username": "chandhu",
+      "email": "chandu@gmail.co",
+      "password": "1234"
+    },
+    {
+      "id": "fd11",
+      "username": "chandhu",
+      "email": "chandu",
+      "password": "1234"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

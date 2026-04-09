@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Full page center */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Card container */
+.container {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Heading */
+.container h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Labels */
+form label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Inputs */
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+form input:focus {
+    border-color: #243b55;
+    box-shadow: 0 0 5px rgba(36, 59, 85, 0.4);
+}
+
+/* Button */
+form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #243b55;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+form button:hover {
+    background: #141e30;
+    transform: translateY(-2px);
+}
+
+/* Optional small text */
+.extra-text {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.extra-text a {
+    color: #243b55;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.extra-text a:hover {
+    text-decoration: underline;
+}
+.extra-text {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.extra-text a {
+    color: #2a5298;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: 0.3s ease;
+}
+
+.extra-text a:hover {
+    color: #1e3c72;
+    text-decoration: underline;
+}
